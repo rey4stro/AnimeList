@@ -11,8 +11,8 @@ Una aplicación moderna y fluida para los amantes del anime. Gestiona tus series
 
 ## 📸 Screenshots
 
-| Buscador de Anime | Detalles y Listas | Gestión de Perfil |
-| :---: | :---: | :---: |
+| Detalles del anime | Buscador | Listas | Lista vacia | Creacion de lista |
+| :---: | :---: | :---: |  :---: |  :---: |
 | ![Preview 1](public/img/screenShoot%20(1).png) | ![Preview 2](public/img/screenShoot%20(2).png) | ![Preview 3](public/img/screenShoot%20(3).png) | ![Preview 3](public/img/screenShoot%20(4).png) | ![Preview 3](public/img/screenShoot%20(5).png) |
 
 ---
