@@ -1,0 +1,123 @@
+@import url(Colores.css);
+
+.contenedor {
+    position: relative;
+    box-sizing: border-box;
+    background-color: var(--Background-Complemento);
+    border-radius: 10px;
+    width: 190px;
+    height: 300px;
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+    align-items: center;
+    overflow: hidden;
+    border: solid 1px var(--Text);
+}
+
+
+
+.contenedor:hover .contBotones {
+    display: flex;
+    background-color: rgba(0, 0, 0, 0.582);
+}
+
+.contBotones {
+    position: absolute;
+    width: 190px;
+    height: 300px;
+    min-width: 190px;
+    min-height: 300px;
+    display: none;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+    z-index: 2px;
+}
+
+.btnDetalles {
+    border: none;
+    width: 70%;
+    padding: 5px;
+    border-radius: 15px;
+    font-size: 15px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-weight: bold;
+    color: var(--Boton-Background);
+    text-align: center;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.btnAgregar {
+    border: none;
+    width: 70%;
+    padding: 5px;
+    border-radius: 15px;
+    font-size: 15px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-weight: bold;
+    color: var(--Text);
+    background-color: var(--Background-Complemento);
+    text-align: center;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.btnAgregar:hover,
+.btnDetalles:hover,
+.btnCambiar:hover,
+.btnBorrar:hover {
+    cursor: pointer;
+    transform: scale(1.1);
+}
+
+
+.imagen {
+    height: 230px;
+    width: 100%;
+    object-fit: cover;
+}
+
+.titulo {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    color: var(--Text);
+    font-weight: 700;
+    text-overflow: ellipsis;
+}
+
+.contBotonesCambiar {
+    width: 70%;
+    display: flex;
+    flex-direction: row;
+    gap: 10px;
+    justify-content: center;
+    align-items: center;
+}
+
+.btnCambiar {
+    background-color: darkgoldenrod;
+    width: 60%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 5px;
+    border-radius: 10px;
+    color: var(--Text);
+    font-size: 20px;
+}
+
+.btnBorrar {
+    background-color: crimson;
+    width: 30%;
+    display: flex;
+    align-items: center;
+    font-size: 20px;
+    justify-content: center;
+    padding: 5px;
+    border-radius: 10px;
+    color: var(--Text);
+}

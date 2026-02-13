@@ -1,0 +1,60 @@
+@import url(Colores.css);
+
+
+.contenedor {
+    position: absolute;
+    width: 90%;
+    max-height: 255px;
+    min-height: 255px;
+    border-radius: 10px;
+    top: 10px;
+    background-color: rgba(0, 0, 0, 0.788);
+    z-index: 6;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    padding: 10px;
+}
+
+.contSalir {
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+    align-items: flex-end;
+    color: crimson;
+    font-size: 30px;
+}
+
+.contSalir:hover {
+    cursor: pointer;
+    color: darkred;
+
+}
+
+.contListas {
+    overflow-y: auto;
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+
+.contLista {
+    background-color: var(--Background);
+    border-radius: 10px;
+    padding: 5px;
+}
+
+.contLista:hover {
+    background-color: var(--Background-Complemento);
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+
+.listaTitulo {
+    color: var(--Text);
+    text-transform: capitalize;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-size: 15px;
+    font-weight: bold;
+}

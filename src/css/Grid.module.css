@@ -1,0 +1,60 @@
+@import url(Colores.css);
+
+.contenedor {
+    box-sizing: border-box;
+    width: 100%;
+    display: flex;
+    flex-direction: row;
+    justify-content: flex-start;
+    align-items: flex-start;
+    gap: 10px;
+    flex-wrap: nowrap;
+    padding: 5px;
+    overflow-y: auto;
+}
+
+.contenedor::-webkit-scrollbar {
+
+    height: 12px;
+}
+
+.contenedor::-webkit-scrollbar-track {
+    background: var(--Background);
+}
+
+.contenedor::-webkit-scrollbar-thumb {
+    background-color: var(--Background-Complemento);
+    border-radius: 6px;
+    border: 2px solid var(--Text);
+}
+
+.contNuevaLista {
+    width: 150px;
+    min-width: 150px;
+    height: 150px;
+    min-height: 150px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: var(--Background-Complemento);
+    border-radius: 15px;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.titulo {
+    color: var(--Text);
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-size: 20px;
+    font-weight: bold;
+}
+
+.icono {
+    color: var(--Text);
+    font-size: 50px;
+}
+
+.contNuevaLista:hover {
+    cursor: pointer;
+    border: solid 5px var(--Text);
+}

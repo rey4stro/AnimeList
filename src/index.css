@@ -1,0 +1,24 @@
+@import url(css/Colores.css);
+
+body {
+  margin: 0;
+  padding: 0;
+  width: 100%;
+  background-color: var(--Background);
+  box-sizing: border-box;
+}
+
+body::-webkit-scrollbar {
+
+  width: 12px;
+}
+
+body::-webkit-scrollbar-track {
+  background: var(--Background);
+}
+
+body::-webkit-scrollbar-thumb {
+  background-color: var(--Background-Complemento);
+  border-radius: 6px;
+  border: 2px solid var(--Text);
+}

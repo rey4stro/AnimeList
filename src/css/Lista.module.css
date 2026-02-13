@@ -1,0 +1,54 @@
+.contenedor {
+
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    max-height: 100vh;
+    box-sizing: border-box;
+
+}
+
+.contenedorInferior {
+
+    width: 100%;
+    box-sizing: border-box;
+    height: 100%;
+    display: flex;
+    flex-direction: row;
+    gap: 10px;
+}
+
+.contenedorAnimesLista {
+
+    height: 100%;
+    width: 100%;
+}
+
+.malAnimes {
+
+    width: 900px;
+    max-height: 100%;
+
+}
+
+.divisor {
+    height: 100vh;
+    border: solid var(--Background-Complemento);
+    border-radius: 10px;
+}
+
+.malAnimesOculto {
+
+    width: 100px;
+    height: 100%;
+}
+
+.grid {
+    width: 100%;
+    display: flex;
+    justify-content: flex-start;
+    align-items: flex-start;
+    gap: 10px;
+    flex-wrap: wrap;
+    height: 100%;
+}
